@@ -1,0 +1,8 @@
+===== GROCERY BILL =====
+Order ID: 6
+
+Bread x 2 = Rs.80.0
+
+------------------------
+Total: Rs.80.0
+Thank you for shopping!

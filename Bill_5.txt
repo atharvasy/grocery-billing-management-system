@@ -1,0 +1,8 @@
+===== GROCERY BILL =====
+Order ID: 5
+
+Rice x 3 = Rs.180.0
+
+------------------------
+Total: Rs.180.0
+Thank you for shopping!
